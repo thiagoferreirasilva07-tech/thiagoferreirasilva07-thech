@@ -13,5 +13,4 @@
 
 Qualquer dúvida entre em contato
 <a href="mailto:thiago.ferreira.silva07@escola.pr.gov.br" target="_blank"><img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" target="_blank"/></a>
-
-![](https://media1.tenor.com/m/qNGCR9PR-_oAAAAd/one-punch-man.gif)
+![](https://media1.tenor.com/m/66aB7vuNpWQAAAAd/blast-and-saitama-versus-cosmic-garou-epic.gif)
